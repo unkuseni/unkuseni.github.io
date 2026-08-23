@@ -8,6 +8,8 @@ interface Project {
   image: string;
   liveLink: string;
   repoLink: string;
+  width?: number;
+  height?: number;
 }
 
 interface WhatProps {
@@ -22,6 +24,8 @@ const DEFAULT_PROJECTS: Project[] = [
     image: "/port.jpeg",
     liveLink: "https://unkuseni.xyz",
     repoLink: "https://github.com/unkuseni/unkuseni.github.io",
+    width: 1080,
+    height: 740,
   },
 ];
 
@@ -34,7 +38,7 @@ const What: React.FC<WhatProps> = ({
   const title = "what";
   return (
     <section
-      className='md:snap-start relative max-sm:pt-5 sm:flex flex-shrink-0 max-sm:bg-[url("/bkg.png")] bg-center bg-no-repeat bg-cover sm:h-[calc(100vh-73px)]'
+      className='relative max-sm:pt-5 sm:flex flex-shrink-0 max-sm:bg-[url("/bkg.jpg")] bg-center bg-no-repeat bg-cover sm:h-[calc(100vh-73px)]'
       ref={sectionRef}
       id="what"
     >
@@ -86,10 +90,7 @@ const What: React.FC<WhatProps> = ({
           </p>
         </article>
       </div>
-      <Carousel
-        className="sm:max-h-[calc(100vh-73px)] h-100"
-        list={worksOnDisplay}
-      />
+      <Carousel className="sm:h-[calc(100vh-73px)]" list={worksOnDisplay} />
     </section>
   );
 };

@@ -22,7 +22,7 @@ const Connect = () => {
 
   return (
     <section
-      className='md:snap-start relative max-sm:pt-5 sm:flex sm:flex-col flex-shrink-0 max-sm:bg-[url("/bkg.png")] bg-center bg-no-repeat bg-cover sm:h-[calc(100vh-73px)]'
+      className='relative max-sm:pt-5 sm:flex sm:flex-col flex-shrink-0 max-sm:bg-[url("/bkg.jpg")] bg-center bg-no-repeat bg-cover sm:h-[calc(100vh-73px)]'
       ref={sectionRef}
       id="connect"
     >

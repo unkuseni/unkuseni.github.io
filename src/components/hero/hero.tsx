@@ -1,6 +1,6 @@
 const Hero = () => {
   return (
-    <div className="md:snap-start w-screen overflow-hidden flex-shrink-0  min-h-[calc(100vh-73px)]">
+    <div className="w-screen overflow-hidden flex-shrink-0  min-h-[calc(100vh-73px)]">
       <div className="relative flex flex-col justify-between flex-nowrap md:min-w-[100vw] min-h-[calc(100vh-73px)] transition-opacity duration-500 p-12 py-24 overflow-hidden">
         <h1 className="text-[clamp(4rem,6vw,7rem)] uppercase font-bold animate-slide-down duration-700 md:text-center">
           <span className='after:content-[","] block my-5'>build, launch</span>
@@ -15,6 +15,9 @@ const Hero = () => {
         <img
           src="/port.jpeg"
           alt="Adeoye Olaseni working on a software development project"
+          width={1080}
+          height={740}
+          decoding="async"
           className="w-3/5 h-auto absolute right-0 sm:right-10 bottom-0 max-w-4xl"
         />
         <h2 className="mb-20 text-[clamp(4rem,6vw,5rem)] uppercase font-bold animate-slide-up duration-700 mix-blend-difference">

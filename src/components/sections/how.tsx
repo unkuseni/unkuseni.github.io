@@ -4,13 +4,13 @@ import { Drawer, VerticalDrawer } from "../drawer/drawer";
 
 const How = () => {
   const [sectionRef, isInView] = useInView<HTMLElement>({
-    threshold: 0.1, // Trigger when 20% of element is visible
+    threshold: 0.1, // Trigger when 10% of element is visible
   });
 
   const title = "how";
   return (
     <section
-      className='md:snap-start relative max-sm:pt-5 sm:flex flex-shrink-0 max-sm:bg-[url("/bkg.png")] bg-center bg-no-repeat bg-cover sm:h-[calc(100vh-73px)] md:border-r border-r-white'
+      className='relative max-sm:pt-5 sm:flex flex-shrink-0 max-sm:bg-[url("/bkg.jpg")] bg-center bg-no-repeat bg-cover sm:h-[calc(100vh-73px)] md:border-r border-r-white'
       ref={sectionRef}
       id="how"
     >
@@ -52,9 +52,11 @@ const How = () => {
       <img
         src="/stack.jpg"
         alt="A balanced stack of stones representing precision, patience, and careful methodology in software development"
-        className={
-          "max-sm:mt-24 max-sm:mx-auto w-full sm:max-w-3xl h-auto object-cover transform transition-transform duration-500 ease-out bg-green-700 flex-shrink-0"
-        }
+        width={1600}
+        height={1067}
+        loading="lazy"
+        decoding="async"
+        className="max-sm:mt-24 max-sm:mx-auto w-full sm:max-w-3xl h-auto object-cover transform transition-transform duration-500 ease-out bg-green-700 flex-shrink-0"
       />
 
       <Drawer
